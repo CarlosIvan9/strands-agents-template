@@ -3,6 +3,9 @@ import os
 from strands import Agent
 from strands.models.openai import OpenAIModel
 
+from strands.vended_tools import notebook
+
+
 model = OpenAIModel(
     client_args={
         "api_key": os.environ["COHERE_API_KEY"],
@@ -13,6 +16,12 @@ model = OpenAIModel(
     params={"stream_options": None},
 )
 
-agent = Agent(model=model)
+
+# First easy example.
+agent = Agent(
+    model=model
+    )
 response = agent("Explain tool calling in one sentence.")
 print(response)
+
+
