@@ -1,6 +1,10 @@
 
 # Run with: 
 # uv run --env-file .env src/strands_agents_template/agent-with-hooks.py
+
+
+# To dos TODOS TODO
+# 1- hook to never ask a user info, only generate content based on the prompt
 import asyncio
 import os
 import re
