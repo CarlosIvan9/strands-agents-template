@@ -39,7 +39,7 @@ flights_agent = Agent(
 
 # If you only want to see the end result
 async def main():
-    logging.basicConfig(level=logging.INFO)
+    logging.basicConfig(level=logging.DEBUG)
     result = await flights_agent.invoke_async(
         "Plan how to create an open source application to look for flights and prices. Use the todo_write tool."
     )
