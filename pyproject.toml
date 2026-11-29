@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "crawl4ai>=0.9.6",
     "openai>=3.24.0",
     "strands-agents[web-fetch]>=1.65.0",
 ]
