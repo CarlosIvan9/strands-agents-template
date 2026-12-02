@@ -1,4 +1,22 @@
 
+# 02/12/2026
+
+### Objective 1:
+
+* Make agent follow the todo plan but using its own knowledge instead of using tools (currently, it only tries the webfetch tool, and if it does not work, it says it does not know.)
+
+Result:
+* I was able to use use its own knowledge instead of tools. 
+* I forced the agent to create todo plan before any tool or model call
+* I forced the agent to not provide any output to the user until all the todos in the list are set to complete.
+
+Future work:
+* I was able to use use its own knowledge instead of tools. This resulted in having a single llm call. I next will create a v2 script to try to try the architecture of an orchestrator calling sub agents to complete each to do task.
+
+
+
+
+
 # 29/11/2026
 
 ### objective 1:
@@ -31,6 +49,7 @@ Status:
 * Installed crawl4ai and have the code for the tool, i still need to make it a tool.
 
 Result:
+* Will not do this as it will take extra time that is not related purely on learning agents.
 
 
 # 27/11/2026
