@@ -11,7 +11,7 @@ Result:
 * I forced the agent to not provide any output to the user until all the todos in the list are set to complete.
 
 Future work:
-* I was able to use use its own knowledge instead of tools. This resulted in having a single llm call. I next will create a v2 script to try to try the architecture of an orchestrator calling sub agents to complete each to do task.
+* I was able to use use its own knowledge instead of tools. This resulted in having a single llm call. I was not able to make multiple llm calls, one for each todo task. Probably I need a better architecture for that. I next will create a v2 script to try to try the architecture of an orchestrator calling sub agents to complete each to do task.
 
 
 
