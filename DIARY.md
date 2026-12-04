@@ -1,4 +1,18 @@
 
+# 04/12/2026
+
+### Objective 1:
+
+* I was able to use use its own knowledge instead of tools. This resulted in having a single llm call. I next will create a v2 script to try to try the architecture of an orchestrator calling sub agents to complete each to do task.
+
+Result:
+* Works just as I wanted. One llm call per to do task, and following the plan. Awesome!! :D
+
+Future work:
+* Once I succeed, I would like to set tracing with mlflow to monitor easier the flow
+
+
+
 # 02/12/2026
 
 ### Objective 1:
