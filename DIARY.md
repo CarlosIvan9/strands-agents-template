@@ -1,4 +1,35 @@
 
+
+# 09/12/2026
+
+### Objective 1:
+
+* Visualize my v2 agent from langfuse
+
+Result:
+*  It worked like a charm!
+
+Future work:
+* Investigate more how to make the best out of langfuse for tracing!
+* Add the skills package Robin suggested me. Check if it covers creation of tests.
+* Continue reading the strands doc to make my agent more complete
+
+
+
+# 07/12/2026
+
+### Objective 1:
+
+* Setup langfuse to track my v2 agent
+
+Result:
+* Langfuse setup properly. 
+
+Future work:
+* Use it to track my v2 agent
+
+
+
 # 04/12/2026
 
 ### Objective 1:
@@ -9,7 +40,7 @@ Result:
 * Works just as I wanted. One llm call per to do task, and following the plan. Awesome!! :D
 
 Future work:
-* Once I succeed, I would like to set tracing with mlflow to monitor easier the flow
+* Once I succeed, I would like to set tracing with langfuse to monitor easier the flow (langfuse setup seemed way easier than mlflow)
 
 
 
