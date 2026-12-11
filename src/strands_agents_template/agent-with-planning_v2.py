@@ -27,7 +27,8 @@ from pathlib import Path
 import asyncio
 from crawl4ai import AsyncWebCrawler
 
-from langfuse import get_client
+from langfuse import get_client, observe, propagate_attributes
+
 
 langfuse = get_client()
 
@@ -82,7 +83,7 @@ class TodoWriteFirstHook(HookProvider):
         if any(tool_use.get("name") == "todo_write" for tool_use in tool_uses):
             return
         self.todo_retry_count += 1
-        if self.todo_retry_count > 2:
+        if self.todo_retry_count > 3:
             raise RuntimeError("The agent did not call todo_write before responding.")
         if tool_uses:
             return
@@ -98,7 +99,7 @@ class TodoWriteFirstHook(HookProvider):
 
 
 class TodoCompletionHook(HookProvider):
-    def __init__(self, max_retries: int = 2) -> None:
+    def __init__(self, max_retries: int = 3) -> None:
         self.max_retries = max_retries
         self.retry_count = 0
         self.resume_pending = False
@@ -225,11 +226,23 @@ orchestrator_agent = Agent(
 )
 
 
+@observe
+async def invoke_orchestrator_agent(prompt: str):
+    # Add additional attributes (user_id, session_id, metadata, version, tags) to all spans created within this execution scope
+    with propagate_attributes(
+        user_id="toot_123",
+        tags=["agent", "toot-learning-langfuse"],
+        metadata={"email": "carlosivanmn9@gmail.com"},
+        version="v2.0.0"
+    ):
+        return await orchestrator_agent.invoke_async(prompt)
+
 
 async def main():
+
     logging.basicConfig(level=logging.INFO)
     # logging.basicConfig(level=logging.DEBUG) # For seeing a massive amount of details (also super interesting)
-    result = await orchestrator_agent.invoke_async(
+    result = await invoke_orchestrator_agent(
         "Give me 5 suggestions to go on a holiday ranked from best to worst. The requirements are:"
         "* The holiday should be within the European Union."
         "* It should be to a cheap destination."

@@ -1,5 +1,32 @@
 
 
+# 11/12/2026
+
+### Pending
+* Investigate more how to make the best out of langfuse for tracing!
+* Add the skills package Robin suggested me. Check if it covers creation of tests.
+* Continue reading the strands doc to make my agent more complete
+
+### Objective 1:
+
+* Learn everything Langfuse has to offer & add code here when needed
+
+Result:
+*  Learn how to add metadata to traces with a decorator
+
+
+Future work:
+* Add the skills package Robin suggested me. Check if it covers creation of tests.
+* Continue reading the strands doc to make my agent more complete* Change code to be able to interact with the agent like in a conversation
+* Learn how to in the dashboard:
+    * You can monitor usage, cost, and latency super easy with the given dashboards!
+    * You can classify traces by topic!
+    * You can create alerts for sudden cost spikes, quality drops, latency changes, or other important changes.
+    * All of this watching videos of official site. Otherwise it would take me a long time and I wont see progress.
+
+
+
+
 # 09/12/2026
 
 ### Objective 1:
